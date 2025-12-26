@@ -1,0 +1,102 @@
+# Full Stack Authentication App (React + Node.js)
+
+This project is a **Full Stack Authentication System** built as part of the **Test Assignment for Full Stack Developer role at Quantum IT Innovation**.
+
+The application includes **user registration, login, JWT-based authentication, protected routes, and a dashboard with a dynamic table**, following all the requirements mentioned in the assignment.
+
+---
+
+## 📸 Screenshots
+
+### 🔐 Login Page
+
+![Login Page](screenshots/login.png)
+
+### 📝 Register Page
+
+![Register Page](screenshots/register.png)
+
+### 📊 Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+## 🚀 Tech Stack
+
+### Frontend
+
+- React.js
+- React Router DOM
+- Tailwind CSS
+- Axios
+- React Toastify
+
+### Backend
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JSON Web Token (JWT)
+- bcrypt.js
+
+---
+
+## ✨ Features
+
+- User Registration (Name, Date of Birth, Email, Password)
+- User Login with JWT Authentication
+- Password hashing using bcrypt
+- JWT token generation and validation
+- User data stored in browser localStorage
+- Protected Dashboard route (accessible only after login)
+- Dynamic table displayed after authentication
+- Toast notifications for success and error messages
+- Logout functionality
+- Clean and responsive UI using Tailwind CSS
+
+---
+
+## 🔐 Authentication Flow
+
+1. User registers or logs in
+2. Backend validates credentials
+3. JWT token and user details are returned
+4. User data is stored in `localStorage`
+5. Dashboard route is protected using a custom `ProtectedRoute`
+6. User can access dashboard only when logged in
+
+---
+
+## 📁 Project Structure
+project-root/
+│
+├── backend/
+│ ├── server.js
+│ ├── routes/
+│ │ └── auth.js
+│ ├── models/
+│ │ └── User.js
+│ └── .env
+│
+└── frontend/
+├── src/
+│ ├── pages/
+│ │ ├── Login.jsx
+│ │ ├── Register.jsx
+│ │ └── Dashboard.jsx
+│ ├── components/
+│ │ └── ProtectedRoute.jsx
+│ ├── App.jsx
+│ └── main.jsx
+
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env` file inside the **backend** folder:
+
+```env
+MONGO_URL=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret_key
+PORT=8080
